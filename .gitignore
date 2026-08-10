@@ -31,6 +31,9 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
+!.env.example
 .env*.local
 
 # typescript
@@ -39,5 +42,11 @@ yarn-error.*
 app-example
 
 # generated native folders
-/ios
-/android
+/RideTogether/ios/
+/RideTogether/android/
+
+# Backend specific
+/Backend/dist/
+/Backend/build/
+/Backend/out/
+
